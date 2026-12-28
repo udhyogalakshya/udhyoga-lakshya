@@ -1773,5 +1773,30 @@
     "lastUpdated": "2026-12-09T13:54:18+00:00",
     "contentSignature": "{\"applicationEnd\":\"\",\"applicationStart\":\"\",\"applyLink\":\"\",\"category\":\"Results\",\"date\":\"\",\"editCorrection\":\"\",\"examDate\":\"\",\"officialLink\":\"https://www.tgprb.in/SI_PC_2026/SI%20PWT%20Preliminary%20Key.pdf\",\"state\":\"Telangana\",\"status\":\"Answer key\",\"title\":\"S I PWT – 2026 DATED 29TH NOV 2026: PRELIMINARY KEY\",\"type\":\"Results\"}",
     "isNew": false
+  },
+  {
+    "_identity": [
+      "row",
+      "job",
+      "telangana",
+      "tgpsc: general recruitment for various technical posts in various departments",
+      "https://websitenew.tgpsc.gov.in/preview/ufjfu1not1rfl05pvelgti0woednuziwmjytmjexmjiwmjyymdi2mtiymtiwmdezos5wzgzhy2nlc3n0aw1lptiwmjctmdytmza=r95v17a0y2d8i13v"
+    ],
+    "type": "Job",
+    "state": "Telangana",
+    "category": "Job",
+    "title": "TGPSC: GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS\nDEPARTMENTS",
+    "applicationStart": "23/12/2026",
+    "applicationEnd": "",
+    "examDate": "Tentative Schedule of Examination April - 2027",
+    "editCorrection": "",
+    "date": "23/12/2026",
+    "officialLink": "https://websitenew.tgpsc.gov.in/preview/UFJFU1NOT1RFL05PVElGTi0wOEdNUzIwMjYtMjExMjIwMjYyMDI2MTIyMTIwMDEzOS5wZGZhY2Nlc3N0aW1lPTIwMjctMDYtMzA=r95v17a0y2d8i13v",
+    "applyLink": "https://application.tgpsc.gov.in/CandidateEntryG082026",
+    "status": "Current",
+    "firstSeen": "2026-12-28T18:59:58+00:00",
+    "lastUpdated": "2026-12-28T18:59:58+00:00",
+    "contentSignature": "{\"applicationEnd\":\"\",\"applicationStart\":\"23/12/2026\",\"applyLink\":\"https://application.tgpsc.gov.in/CandidateEntryG082026\",\"category\":\"Job\",\"date\":\"23/12/2026\",\"editCorrection\":\"\",\"examDate\":\"Tentative Schedule of Examination April - 2027\",\"officialLink\":\"https://websitenew.tgpsc.gov.in/preview/UFJFU1NOT1RFL05PVElGTi0wOEdNUzIwMjYtMjExMjIwMjYyMDI2MTIyMTIwMDEzOS5wZGZhY2Nlc3N0aW1lPTIwMjctMDYtMzA=r95v17a0y2d8i13v\",\"state\":\"Telangana\",\"status\":\"Current\",\"title\":\"TGPSC: GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS\\nDEPARTMENTS\",\"type\":\"Job\"}",
+    "isNew": true
   }
 ]
