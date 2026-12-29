@@ -73,7 +73,11 @@
   function isUpcomingStatus(r){return /\b(upcoming|scheduled|tentative|calendar|to\s*be\s*held|forthcoming)\b/i.test(norm(r.status));}
   function isClosed(r){return /\b(closed|expired|over|withdrawn|cancelled|declared)\b/i.test(norm(r.status));}
   function isSpecialLatestStatus(r){return /\b(extended|closing\s*soon)\b/i.test(norm(r.status));}
-  function active(r){if(isClosed(r))return false;const e=endDate(r);return !e||e>=new Date();}
+  function active(r){
+  if(isClosed(r))return false;
+  const deadline=parseDate(r.applicationEnd||r.end||"");
+  return !deadline||deadline>=new Date();
+  }
 
   function category(r){
     if(r.portal_category&&["latest-notifications","upcoming-exams","results-admit-cards"].includes(norm(r.portal_category))){
