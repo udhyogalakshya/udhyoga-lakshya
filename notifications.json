@@ -1817,11 +1817,11 @@
     "editCorrection": "",
     "date": "12/01/2027",
     "officialLink": "https://download.oliveboard.in/pdf/OICL-AO-Notification-2026.pdf?utm_source=chatgpt.com",
-    "applyLink": "",
+    "applyLink": "https://ibpsreg.ibps.in/oiclaoapr26/",
     "status": "Current",
     "firstSeen": "2026-12-30T21:34:03+00:00",
-    "lastUpdated": "2026-12-30T21:34:03+00:00",
-    "contentSignature": "{\"applicationEnd\":\"12/01/2027\",\"applicationStart\":\"29/12/2026\",\"applyLink\":\"\",\"category\":\"Job\",\"date\":\"12/01/2027\",\"editCorrection\":\"\",\"examDate\":\"Tentative Schedule 25th January, 2027\",\"officialLink\":\"https://download.oliveboard.in/pdf/OICL-AO-Notification-2026.pdf?utm_source=chatgpt.com\",\"state\":\"Central Goverment\",\"status\":\"Current\",\"title\":\"RECRUITMENT OF 596 ADMINISTRATIVE OFFICERS (SCALE-I) IN \\r\\nTHE ORIENTAL INSURANCE COMPANY LIMITED\",\"type\":\"Job\"}",
+    "lastUpdated": "2026-12-31T12:40:08+00:00",
+    "contentSignature": "{\"applicationEnd\":\"12/01/2027\",\"applicationStart\":\"29/12/2026\",\"applyLink\":\"https://ibpsreg.ibps.in/oiclaoapr26/\",\"category\":\"Job\",\"date\":\"12/01/2027\",\"editCorrection\":\"\",\"examDate\":\"Tentative Schedule 25th January, 2027\",\"officialLink\":\"https://download.oliveboard.in/pdf/OICL-AO-Notification-2026.pdf?utm_source=chatgpt.com\",\"state\":\"Central Goverment\",\"status\":\"Current\",\"title\":\"RECRUITMENT OF 596 ADMINISTRATIVE OFFICERS (SCALE-I) IN \\r\\nTHE ORIENTAL INSURANCE COMPANY LIMITED\",\"type\":\"Job\"}",
     "isNew": true
   }
 ]
