@@ -1823,5 +1823,30 @@
     "lastUpdated": "2026-12-31T12:40:08+00:00",
     "contentSignature": "{\"applicationEnd\":\"12/01/2027\",\"applicationStart\":\"29/12/2026\",\"applyLink\":\"https://ibpsreg.ibps.in/oiclaoapr26/\",\"category\":\"Job\",\"date\":\"12/01/2027\",\"editCorrection\":\"\",\"examDate\":\"Tentative Schedule 25th January, 2027\",\"officialLink\":\"https://download.oliveboard.in/pdf/OICL-AO-Notification-2026.pdf?utm_source=chatgpt.com\",\"state\":\"Central Goverment\",\"status\":\"Current\",\"title\":\"RECRUITMENT OF 596 ADMINISTRATIVE OFFICERS (SCALE-I) IN \\r\\nTHE ORIENTAL INSURANCE COMPANY LIMITED\",\"type\":\"Job\"}",
     "isNew": true
+  },
+  {
+    "_identity": [
+      "row",
+      "results",
+      "telangana",
+      "telangana police:sct pc civil and / or equivalent preliminary key released",
+      "https://www.tgprb.in/si_pc_2026/pc%20pwt%20preliminary%20key.pdf"
+    ],
+    "type": "Results",
+    "state": "Telangana",
+    "category": "Results",
+    "title": "Telangana Police:SCT PC Civil and / or Equivalent PRELIMINARY KEY Released",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "examDate": "",
+    "editCorrection": "",
+    "date": "",
+    "officialLink": "https://www.tgprb.in/SI_PC_2026/PC%20PWT%20Preliminary%20Key.pdf",
+    "applyLink": "",
+    "status": "Answer key",
+    "firstSeen": "2027-01-01T16:08:46+00:00",
+    "lastUpdated": "2027-01-01T16:08:46+00:00",
+    "contentSignature": "{\"applicationEnd\":\"\",\"applicationStart\":\"\",\"applyLink\":\"\",\"category\":\"Results\",\"date\":\"\",\"editCorrection\":\"\",\"examDate\":\"\",\"officialLink\":\"https://www.tgprb.in/SI_PC_2026/PC%20PWT%20Preliminary%20Key.pdf\",\"state\":\"Telangana\",\"status\":\"Answer key\",\"title\":\"Telangana Police:SCT PC Civil and / or Equivalent PRELIMINARY KEY Released\",\"type\":\"Results\"}",
+    "isNew": true
   }
 ]
